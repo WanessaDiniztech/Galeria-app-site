@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeria de Apps - Downloads</title>
+
+    <meta name="description" content="Galeria moderna de aplicativos e arquivos para download com tema roxo e preto" />
+    <meta name="author" content="Dualite Alpha" />
+
+    <meta property="og:title" content="Galeria de Apps - Downloads" />
+    <meta property="og:description" content="Galeria moderna de aplicativos e arquivos para download com tema roxo e preto" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://ibb.co/67X3xfSV" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Galeria de Apps - Downloads" />
+    <meta name="twitter:description" content="Galeria moderna de aplicativos e arquivos para download com tema roxo e preto" />
+    <meta name="twitter:site" content="@dualitedev" />
+    <meta name="twitter:image" content="https://ibb.co/67X3xfSV" />
+
+    <link rel="icon" type="image/png" sizes="16x16" href="https://i.ibb.co/HLfD5wgf/dualite-favicon.png" />
+    <link rel="canonical" href="https://alpha.dualite.dev" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Galeria de Apps",
+        "url": "https://alpha.dualite.dev",
+        "description": "Galeria moderna de aplicativos e arquivos para download com tema roxo e preto",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Dualite Alpha"
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1 class="header-title">Galeria de Apps</h1>
+        <p class="header-subtitle">Baixe Meus aplicativos e arquivos favoritos</p>
+      </header>
+
+      <main class="main-content">
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Cards serão inseridos aqui via JavaScript -->
+        </div>
+      </main>
+
+      <!-- Modal de loading -->
+      <div class="loading-modal" id="loadingModal">
+        <div class="loading-content">
+          <div class="spinner"></div>
+          <p>Preparando download...</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
